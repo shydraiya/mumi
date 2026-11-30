@@ -1,0 +1,29 @@
+{
+  "approvedCredits": 52,
+  "ai_model": "meshy-t2.5",
+  "model_type": "smart-topology",
+  "target_polycount": 20000,
+  "texture": "2K PBR",
+  "animationActionIds": [
+    0,
+    466
+  ],
+  "localMotions": [
+    "fall",
+    "land"
+  ],
+  "characters": [
+    {
+      "key": "Magistrate",
+      "height": 1.75,
+      "prompt": "Single full-body Korean Joseon county magistrate, middle-aged man about 55, stocky with a full belly, fleshy jowls, heavy eyelids, arched brows, thin moustache and short pointed beard, smug calculating expression, recognizable greedy official archetype without monstrous exaggeration. Traditional black samo official hat with short side wings, formal dark burgundy danryeong robe with broad sleeves and a modest square embroidered chest badge, plain official belt, loose trousers and black cloth shoes. Robe has separate side openings allowing the legs to move. Grounded slightly stylized realistic game art, clear facial planes. Upright T-pose, arms horizontal, hands open and empty, feet apart. No throne, no props, no pedestal, no scenery. One animation-ready character.",
+      "texture": "Deep muted burgundy Joseon official robe, slightly faded cloth folds, restrained traditional square chest embroidery without readable text, black samo hat and black cloth shoes, dull dark belt with small aged brass details. Weathered light-medium Korean skin, fleshy cheeks, small facial wrinkles, dark thin moustache and short beard. Semi-realistic game textures, rough cloth, controlled silk sheen, no bright gold luxury armor, no blood, no symbols of kingship."
+    },
+    {
+      "key": "Husband",
+      "height": 1.8,
+      "prompt": "Single full-body Korean man in his early thirties, modestly handsome ordinary merchant, balanced facial features, natural strong eyebrows, calm slightly reserved expression, clean-shaven, lean average working build without exaggerated muscles. Dark hair in a simple Joseon topknot with a plain narrow white cloth headband. Humble white cotton jeogori jacket tied properly across the chest, separate loose white baji trousers tied at the waist and ankles, simple cotton waist tie, worn straw shoes. No long robe, no official hat, no jewelry. Grounded slightly stylized realistic game character matching a rustic Korean mountain village, natural proportions. Upright T-pose, arms horizontal, open empty hands, feet apart. No props, no pedestal, no scenery. One character.",
+      "texture": "Natural off-white coarse cotton Korean jeogori and separate loose baji trousers, subtle differences in warm white between jacket and trousers, plain white ties and ankle bindings, restrained wear and light dust at hems, no blood or colorful embroidery. Warm light-medium Korean skin, healthy ordinary handsome face, dark eyebrows and black hair in a simple topknot, natural straw shoes. Semi-realistic grounded game textures, visible cotton weave and matte surfaces, no modern fasteners, no silk sheen, no makeup."
+    }
+  ]
+}

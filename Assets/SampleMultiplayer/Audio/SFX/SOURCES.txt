@@ -1,0 +1,22 @@
+CC0 Foley sources, downloaded 2026-12-01.
+
+Various Sound Effects by laleksic
+https://opengameart.org/content/various-sound-effects
+https://opengameart.org/sites/default/files/sounds_8.zip
+License: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+DoorOpen.wav: door_creak_open.wav
+DoorClose.wav: door_creak_close.wav
+PaperInspect.wav: turn_page.wav
+ObjectInspect.wav: drawer_open.wav
+
+Various Paper Sound Effects by Luckius
+https://opengameart.org/content/various-paper-sound-effects
+https://opengameart.org/sites/default/files/sounds_6.zip
+License: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+ClothInspect.wav: Paper Sound - 1.wav (soft rustle substitute)
+TraceInspect.wav: Paper Sound - 2.wav (soft rustle substitute)
+EvidencePickup.wav: Paper Sound - 3.wav
+
+Edits: mono PCM 44.1kHz; high/low pass filtering, loudness normalization,
+short fade-in. Rustles are used as interaction cues, not literal recordings
+of cloth or ground. Original archives and pages: Artifacts/SFXSources.

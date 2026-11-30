@@ -1,0 +1,31 @@
+추가 NPC 생성 명세 v0.1
+용도: Unity 산골 마을 대화 NPC. 새로운 증언·이름·알리바이는 이 외형 제작으로 확정하지 않는다.
+범위: 촌장, 여성 주민, 나무꾼 3명. 둔기 종류와 접촉 물증은 별도 미확정이므로 생성 범위에서 제외한다.
+
+공통 외형
+조선 시대 산골 주민. 조금 투박한 얼굴과 손, 햇볕에 탄 피부, 닳고 기운 무명옷, 거친 천의 질감. 지나친 미형·화장·화려한 관복·괴물 같은 과장은 피한다. 기존 마을 건물과 어울리는 절제된 반실사 게임 캐릭터. 세 인물의 얼굴, 나이, 체격, 옷 색을 구별한다. 리깅을 위해 똑바른 T 자세, 손과 발 및 팔다리 분리, 손에 물건을 들리지 않는다. 지게 등은 별도 소품으로 부착한다.
+
+생성 설정 (사용자가 승인했고 3명 생성·텍스처·리깅 완료)
+meshy-t2.5 / smart-topology / triangle / target_polycount 15000 / t-pose
+FBX + GLB / preview 5 + refine 2K texture 10 + rig 5 = 인물당 20크레딧, 3명 총 60크레딧.
+refine은 모델 override 없이 preview의 권장 경로를 따른다. 8K, 추가 remesh, 유료 추가 동작, 재생성은 포함하지 않는다. 기본 walking/running은 rig에 포함된다.
+사용자 추가 요청인 기본 idle은 각 생성 골격의 걷기 반주기 평균 포즈를 바탕으로 4초 호흡 루프를 작성했다. 추가 Meshy 애니메이션 비용은 없으며 총 60크레딧 사용, 확인 잔액 875크레딧이다. 실제 프롬프트와 생성 결과는 다를 수 있다. 검수 화면 및 task 기록을 함께 보관한다.
+예상 체격: 촌장 1.65m, 여성 주민 1.58m, 나무꾼 1.72m. 외형 작업용 비율이며 서사 속 확정 신체 치수가 아니다.
+
+촌장 geometry prompt
+Single full-body elderly Korean mountain village elder, Joseon era, age about 65, slightly stocky ordinary build, broad weathered face, pronounced cheekbones, small kind tired eyes, rough hands, short grey beard and grey hair in a simple topknot with a plain cloth headband. Humble coarse cotton jeogori and loose baji trousers, simple cloth waist tie, worn straw shoes. Slightly rustic and unpolished, grounded semi-realistic game art, readable facial planes, modest layered clothing with restrained folds. Upright symmetrical T-pose, arms horizontal, open empty hands, fingers separated, feet apart. No hat, no official robes, no weapon, no props, no pedestal, no scenery. One character only, clean animation-friendly anatomy.
+촌장 texture prompt
+Muted faded charcoal and warm grey coarse cotton clothing, dusty brown cloth waist tie, sun-weathered medium tan skin, visible restrained wrinkles and age spots, grey hair and short grey beard, worn natural straw shoes, subtle stitched repairs and frayed fabric edges. Rustic Joseon mountain villager, restrained semi-realistic game textures, rough matte surfaces, no modern patterns, no gilding, no makeup, no blood.
+
+여성 주민 geometry prompt
+Single full-body middle-aged Korean woman from a remote Joseon mountain village, age about 48, sturdy ordinary build, broad weathered face, strong cheekbones, slightly uneven natural features, practical expression, rough working hands. Dark hair with a few grey strands pulled into a compact plain low bun, no ornaments. Practical coarse cotton jeogori, simple calf-length gathered chima with modest volume, plain tied work apron, cloth leggings and worn straw shoes. Rustic slightly unpolished appearance, grounded semi-realistic game character with clear readable facial planes. Upright T-pose, arms horizontal, open empty hands, fingers separated, feet apart. No basket, no tools, no jewelry, no pedestal, no scenery. One character only.
+여성 주민 texture prompt
+Faded dusty indigo cotton skirt, muted beige-grey jeogori, worn dull brown work apron, patch repairs and subtle fraying, sun-weathered tan skin with light wrinkles, dark hair with a few grey strands, natural straw shoes. Rural Joseon working woman, rough matte cotton, practical lived-in appearance, restrained semi-realistic game textures, no silk sheen, no bright makeup, no blood, no ornate motifs.
+
+나무꾼 geometry prompt
+Single full-body adult Korean male mountain woodcutter, Joseon era, age about 38, broad shoulders and sturdy working build without exaggerated muscles, square sun-weathered face, broad nose, short rough stubble, strong rough hands. Dark hair tied into a plain small topknot with a narrow cloth headband. Worn coarse cotton short jeogori, loose baji trousers, cloth calf wraps, plain rope waist tie, worn straw shoes. Rustic slightly awkward ordinary face, grounded semi-realistic game character, clear readable facial planes, simple clothing layers. Upright T-pose, arms horizontal, open empty hands, fingers separated, feet apart. No axe, no wood bundle, no backpack, no pedestal, no scenery. One character only, animation-friendly anatomy.
+나무꾼 texture prompt
+Faded earthy brown jeogori, muted olive-grey loose trousers, dirty off-white calf wraps, dull rope waist tie, dusty straw shoes. Sun-tanned skin, subtle dirt on hands and clothes, short dark stubble and dark hair, coarse cotton weave, small sewn patches, restrained frayed edges. Rustic Joseon laborer, matte semi-realistic game textures, no modern fasteners, no polished leather armor, no blood.
+
+검수 및 통합
+생성 성공 후 task ID와 사용 크레딧을 기록하고 중복 발주를 방지한다. 얼굴·손·옷의 관통·다리 분리·폴리곤 수·재질 참조·발바닥 높이·리그를 확인한다. Unity에서는 별도 NPC 프리팹으로 가져와 원본과 플레이어 프리팹을 보존한다. 대기 포즈와 기존 NpcDialogueActor 연결 가능성을 확인하고 외형 미리보기를 만든다. 최종 증언은 이번 외형 작업에 넣지 않는다.

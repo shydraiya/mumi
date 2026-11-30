@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25d09b7865ac9cd45b9ecdbad1552b97, type: 3}
+  m_Name: CorpseHeadBlood
+  m_EditorClassIdentifier: Assembly-CSharp::Mumi.SampleMultiplayer.DiscoveryItem
+  itemId: corpse-head-blood
+  displayName: "\uBA38\uB9AC \uC8FC\uBCC0 \uD54F\uC790\uAD6D"
+  image: {fileID: 0}
+  description: "\uC2DC\uCCB4\uC758 \uBA38\uB9AC \uC8FC\uBCC0\uC5D0 \uD54F\uC790\uAD6D\uC774
+    \uB0A8\uC544 \uC788\uB2E4."

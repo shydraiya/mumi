@@ -6,8 +6,23 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: b4aed04cbfb4ab14ebbeeec72260edfc
+  - enabled: 1
+    path: Assets/Scenes/Lobby.unity
+    guid: afd27ddc927755e4abd2a50efebf4905
+  - enabled: 1
+    path: Assets/Naganeupseong/Scene/Village.unity
+    guid: 34d9d4ca381f14b4c8f7e28e3698e3b2
+  - enabled: 1
+    path: Assets/Scenes/Resolution.unity
+    guid: 138404bc5e0230648880962d2db429b5
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/Naganeupseong/Scene/Demo.unity
+    guid: b2b914ec41007a646849efacc2a5ec1e
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

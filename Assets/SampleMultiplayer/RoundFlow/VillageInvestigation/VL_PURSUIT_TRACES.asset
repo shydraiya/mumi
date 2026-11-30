@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25d09b7865ac9cd45b9ecdbad1552b97, type: 3}
+  m_Name: VL_PURSUIT_TRACES
+  m_EditorClassIdentifier: Assembly-CSharp::Mumi.SampleMultiplayer.DiscoveryItem
+  itemId: VL_PURSUIT_TRACES
+  displayName: "\uC0B0\uAE38\uC758 \uD750\uD2B8\uB7EC\uC9C4 \uC218\uD480"
+  image: {fileID: 0}
+  description: "\uC0B0\uAE38 \uC606 \uC218\uD480\uC774 \uD5E4\uC9D1\uC5B4\uC838 \uC788\uACE0
+    \uB0AE\uC740 \uAC00\uC9C0\uAC00 \uBD80\uB7EC\uC838 \uC788\uB2E4. \uD759\uC5D0\uB294
+    \uBC1C\uAD7D\uCC98\uB7FC \uAC08\uB77C\uC9C4 \uC790\uAD6D\uACFC \uC0AC\uB78C\uC758
+    \uBC1C\uC790\uAD6D\uC774 \uB4A4\uC11E\uC5EC \uC788\uB2E4.\n\n\uC0AC\uAC74 \uD604\uC7A5\uC73C\uB85C
+    \uC774\uC5B4\uC9C0\uB294 \uAE38 \uAC00\uAE4C\uC774\uC5D0 \uC788\uC9C0\uB9CC,
+    \uD754\uC801\uB9CC\uC73C\uB85C \uC9C0\uB098\uAC04 \uC0AC\uB78C\uC758 \uC2E0\uC6D0\uC744
+    \uC54C\uC544\uB0BC \uC218\uB294 \uC5C6\uB2E4."

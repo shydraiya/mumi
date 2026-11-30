@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25d09b7865ac9cd45b9ecdbad1552b97, type: 3}
+  m_Name: SO_WIFE_WEAPON_TRUTH
+  m_EditorClassIdentifier: Assembly-CSharp::Mumi.SampleMultiplayer.DiscoveryItem
+  itemId: SO_WIFE_WEAPON_TRUTH
+  displayName: "\uC544\uB0B4: \uB454\uAE30\uC640 \uADC0\uAC00 \xB7 \uC99D\uAC70 \uC81C\uC2DC
+    \uD6C4"
+  image: {fileID: 0}
+  description: "\uADF8 \uBB3C\uAC74\uACFC \uC81C\uAC00 \uB3CC\uC544\uC624\uB294 \uAC83\uC744
+    \uBCF8 \uC0AC\uB78C\uC758 \uB9D0\uAE4C\uC9C0 \uC788\uB2E4\uBA74\u2026. \uD639\uC2DC
+    \uBAB0\uB77C \uAC00\uC838\uAC04 \uB454\uAE30\uB294 \uC81C \uAC83\uC774\uC5D0\uC694.
+    \uB5A0\uB098\uB824\uB294 \uC5B4\uC0AC\uB97C \uBD99\uC7A1\uACE0 \uC2F6\uC740 \uB9C8\uC74C\uC5D0
+    \uBA38\uB9AC\uB97C \uB0B4\uB9AC\uCCE4\uC5B4\uC694. \uC4F0\uB7EC\uC9C4 \uBAA8\uC2B5\uC744
+    \uBCF4\uACE0 \uB180\uB77C \uB3C4\uB9DD\uCCE4\uACE0, \uC99D\uAC70\uB97C \uC228\uACBC\uC5B4\uC694.
+    \uC5B4\uC0AC\uB97C \uC8FD\uC778 \uC0AC\uB78C\uC740 \uC800\uC608\uC694."

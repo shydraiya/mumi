@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-30",
+  "approvedModel": "meshy-t2.5",
+  "approvedCredits": 60,
+  "status": "completed",
+  "consumedCredits": 60,
+  "remainingBalance": 875,
+  "idle": "Local four-second generic breathing loop authored from each generated skeleton's averaged walking pose; no extra Meshy animation credits",
+  "reviewScene": "Assets/SampleMultiplayer/VillageNpcs/NpcAppearanceReview.unity",
+  "verification": "Artifacts/NpcGeneration/verification.txt",
+  "purpose": "Three rustic Joseon village NPCs, textured and rigged for Unity; basic idle required",
+  "characters": [
+    {"key":"Chief","label":"촌장","height":1.65,"previewTask":"01a228cc-7333-7212-bbcb-a16134032081","refineTask":"01a228cd-f9fb-7079-8981-360f56573632","rigTask":"01a228ce-db7f-7629-8183-76489f634baa"},
+    {"key":"ResidentWoman","label":"여성 주민","height":1.58,"previewTask":"01a228cc-8b95-7707-8929-7f92be21a990","refineTask":"01a228ce-0b1e-7524-bd4c-1539c54929f7","rigTask":"01a228ce-f4c5-743e-b435-1de8573385f4"},
+    {"key":"Woodcutter","label":"나무꾼","height":1.72,"previewTask":"01a228cc-a30a-74fb-b879-17785323d31f","refineTask":"01a228ce-1f90-75c3-b9b7-5a111ac5f310","rigTask":"01a228cf-1522-7760-a982-658efb2bfcf7"}
+  ]
+}

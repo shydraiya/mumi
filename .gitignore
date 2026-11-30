@@ -45,6 +45,7 @@ Desktop.ini
 
 # Local artifact-generation intermediates
 /tmp/
+/Artifacts/
 
 # Assets are opt-in. Do not add third-party assets without explicit approval.
 /Assets/*
@@ -88,3 +89,97 @@ Desktop.ini
 /Assets/**/*.ogg.meta
 /Assets/**/*.anim
 /Assets/**/*.anim.meta
+
+# Project-owned SampleScene multiplayer prototype
+!/Assets/SampleMultiplayer/
+!/Assets/SampleMultiplayer.meta
+!/Assets/SampleMultiplayer/Audio/MagistratesSilence01.wav
+!/Assets/SampleMultiplayer/Audio/MagistratesSilence01.wav.meta
+!/Assets/SampleMultiplayer/Audio/MagistratesSilence02.wav
+!/Assets/SampleMultiplayer/Audio/MagistratesSilence02.wav.meta
+!/Assets/SampleMultiplayer/Audio/FinalBallot.wav
+!/Assets/SampleMultiplayer/Audio/FinalBallot.wav.meta
+!/Assets/SampleMultiplayer/Audio/HanEpilogue.wav
+!/Assets/SampleMultiplayer/Audio/HanEpilogue.wav.meta
+!/Assets/SampleMultiplayer/Audio/SFX/*.wav
+!/Assets/SampleMultiplayer/Audio/SFX/*.wav.meta
+
+# Door geometry derived locally from the external Naganeupseong package
+/Assets/SampleMultiplayer/DoorMeshes/
+/Assets/SampleMultiplayer/DoorMeshes.meta
+
+# Source-only publication: local media and derived character geometry
+/Assets/SampleMultiplayer/Audio/**/*.wav
+/Assets/SampleMultiplayer/Audio/**/*.wav.meta
+/Assets/SampleMultiplayer/PlayerModelsV2/Magistrate/ClothingBlood/MagistrateBloodDecal.asset
+/Assets/SampleMultiplayer/PlayerModelsV2/Magistrate/ClothingBlood/MagistrateBloodDecal.asset.meta
+/Assets/SampleMultiplayer/PlayerModelsV2/Magistrate/OfficialBody.asset
+/Assets/SampleMultiplayer/PlayerModelsV2/Magistrate/OfficialBody.asset.meta
+/Assets/SampleMultiplayer/PlayerModelsV2/Magistrate/Samo_crown.asset
+/Assets/SampleMultiplayer/PlayerModelsV2/Magistrate/Samo_crown.asset.meta
+/Assets/SampleMultiplayer/PlayerModelsV2/Magistrate/Samo_front.asset
+/Assets/SampleMultiplayer/PlayerModelsV2/Magistrate/Samo_front.asset.meta
+/Assets/SampleMultiplayer/PlayerModelsV2/Magistrate/Samo_left_wing.asset
+/Assets/SampleMultiplayer/PlayerModelsV2/Magistrate/Samo_left_wing.asset.meta
+/Assets/SampleMultiplayer/PlayerModelsV2/Magistrate/Samo_right_wing.asset
+/Assets/SampleMultiplayer/PlayerModelsV2/Magistrate/Samo_right_wing.asset.meta
+/Assets/SampleMultiplayer/PlayerModelsV3/Magistrate/ClothingBlood/MagistrateBloodDecal.asset
+/Assets/SampleMultiplayer/PlayerModelsV3/Magistrate/ClothingBlood/MagistrateBloodDecal.asset.meta
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/HeadBloodStain.asset
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/HeadBloodStain.asset.meta
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/Merchant_Body_Prone.asset
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/Merchant_Body_Prone.asset.meta
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/Merchant_Durumagi_Prone.asset
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/Merchant_Durumagi_Prone.asset.meta
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/Merchant_Durumagi_Skinned.asset
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/Merchant_Durumagi_Skinned.asset.meta
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/Merchant_NoHat_NoShirt.asset
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/Merchant_NoHat_NoShirt.asset.meta
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/SM_Durumagi01a_Fitted_InvestigationCollision.asset
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/SM_Durumagi01a_Fitted_InvestigationCollision.asset.meta
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/SM_Male_InvestigationCollision.asset
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/SM_Male_InvestigationCollision.asset.meta
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/ShoulderInspectionRegion.asset
+/Assets/SampleMultiplayer/Prefabs/MerchantRobe/ShoulderInspectionRegion.asset.meta
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Gisaeng_Body.asset
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Gisaeng_Body.asset.meta
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Gisaeng_Dressed_Hair.asset
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Gisaeng_Dressed_Hair.asset.meta
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Gisaeng_Ivory_Jeogori.asset
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Gisaeng_Ivory_Jeogori.asset.meta
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Gisaeng_Norigae.asset
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Gisaeng_Norigae.asset.meta
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Gisaeng_Plum_Chima.asset
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Gisaeng_Plum_Chima.asset.meta
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_-_Incognito_Black_Gat.asset
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_-_Incognito_Black_Gat.asset.meta
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_-_Incognito_Plain_Dopo.asset
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_-_Incognito_Plain_Dopo.asset.meta
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_-_Incognito_Plain_Shoes.asset
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_-_Incognito_Plain_Shoes.asset.meta
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_Body.asset
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_Body.asset.meta
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_CompleteArms_Body.asset
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_CompleteArms_Body.asset.meta
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_Rigged_Dopo.asset
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_Rigged_Dopo.asset.meta
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_Rigged_Gat.asset
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_Rigged_Gat.asset.meta
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_Rigged_Shoes.asset
+/Assets/SampleMultiplayer/Prefabs/StoryCharacters/Magistrate_Rigged_Shoes.asset.meta
+/Assets/SampleMultiplayer/RoundFlow/StoryEvidence/MagistrateBloodDecal.asset
+/Assets/SampleMultiplayer/RoundFlow/StoryEvidence/MagistrateBloodDecal.asset.meta
+/Assets/SampleMultiplayer/ValleyMap/PineCrown.asset
+/Assets/SampleMultiplayer/ValleyMap/PineCrown.asset.meta
+/Assets/SampleMultiplayer/ValleyMap/Ramp-Chief House.asset
+/Assets/SampleMultiplayer/ValleyMap/Ramp-Chief House.asset.meta
+/Assets/SampleMultiplayer/ValleyMap/Ramp-Couple House.asset
+/Assets/SampleMultiplayer/ValleyMap/Ramp-Couple House.asset.meta
+/Assets/SampleMultiplayer/ValleyMap/Ramp-Resident House A.asset
+/Assets/SampleMultiplayer/ValleyMap/Ramp-Resident House A.asset.meta
+/Assets/SampleMultiplayer/ValleyMap/Ramp-Resident House B.asset
+/Assets/SampleMultiplayer/ValleyMap/Ramp-Resident House B.asset.meta
+/Assets/SampleMultiplayer/ValleyMap/ValleyRock.asset
+/Assets/SampleMultiplayer/ValleyMap/ValleyRock.asset.meta
+/Assets/SampleMultiplayer/VillageNpcs/ResidentWoman/ResidentWoman_Cleaned.asset
+/Assets/SampleMultiplayer/VillageNpcs/ResidentWoman/ResidentWoman_Cleaned.asset.meta

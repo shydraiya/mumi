@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a22357d13e9ed304e8b2f3a4ba1a04d8, type: 3}
+  m_Name: NPC_Chief
+  m_EditorClassIdentifier: Assembly-CSharp::Mumi.SampleMultiplayer.NpcDialogue
+  npcId: VL_NPC_Chief
+  displayName: "\uCD0C\uC7A5"
+  greeting: "\uADF8\uB0A0\uC758 \uC77C\uC774\uB77C\uBA74, \uB0B4\uAC00 \uC9C1\uC811
+    \uC544\uB294 \uAC83\uBD80\uD130 \uC774\uC57C\uAE30\uD574 \uBCF4\uACA0\uC18C."
+  topics:
+  - question: "\uADF8\uB0A0 \uBC24 \uC0C1\uC778\uC744 \uB9CC\uB0AC\uC2B5\uB2C8\uAE4C?"
+    testimony: {fileID: 11400000, guid: c9d3bb36de47309418f31f2db37f8f49, type: 2}
+    access:
+      roleMask: -1
+      phaseMask: -1
+      requiredDiscoveries: []
+  - question: "\uC0C1\uC778\uC740 \uC5B4\uB5BB\uAC8C \uC774 \uB9C8\uC744\uC5D0 \uC624\uAC8C
+      \uB418\uC5C8\uC2B5\uB2C8\uAE4C?"
+    testimony: {fileID: 11400000, guid: f05ee2c081a026b41b222033c804409f, type: 2}
+    access:
+      roleMask: -1
+      phaseMask: -1
+      requiredDiscoveries: []
+  - question: "\uC774 \uC720\uD488\uACFC \uC61B \uC7AC\uC0C1\uC5D0 \uAD00\uD574 \uC544\uB294
+      \uAC83\uC774 \uC788\uC2B5\uB2C8\uAE4C?"
+    testimony: {fileID: 11400000, guid: 9b6c498200452574d883653b62b5882d, type: 2}
+    access:
+      roleMask: -1
+      phaseMask: 32
+      requiredDiscoveries:
+      - VL_FAMILY_TOKEN

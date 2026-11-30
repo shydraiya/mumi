@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25d09b7865ac9cd45b9ecdbad1552b97, type: 3}
+  m_Name: VL_INSPECTOR_REPLY
+  m_EditorClassIdentifier: Assembly-CSharp::Mumi.SampleMultiplayer.DiscoveryItem
+  itemId: VL_INSPECTOR_REPLY
+  displayName: "\uC5B4\uC0AC\uC758 \uC9E7\uC740 \uB2F5\uC2E0"
+  image: {fileID: 0}
+  description: "\uC5B4\uC0AC\uC640\uC758 \uC57D\uC18D\uC744 \uD655\uC778\uD558\uB294
+    \uC9E7\uC740 \uB2F5\uC2E0\uC774\uB2E4.\n\n\u201C\uC624\uB298 \uBC24, \uC57D\uC870\uD55C
+    \uC0B0\uACE8 \uB9C8\uC744\uC5D0\uC11C \uB2E4\uC2DC \uB9CC\uB098 \uC774\uC57C\uAE30\uD569\uC2DC\uB2E4.
+    \uAD00\uC544\uC758 \uB208\uC744 \uD53C\uD574\uC57C \uD558\uB2C8 \uC870\uC2EC\uD558\uC5EC
+    \uC624\uC2DC\uC624.\u201D\n\n\uC57D\uC18D\uC774 \uC788\uC5C8\uB2E4\uB294 \uAC83\uC740
+    \uC54C \uC218 \uC788\uC9C0\uB9CC, \uC774 \uCABD\uC9C0\uB9CC\uC73C\uB85C \uC57D\uC18D
+    \uC7A5\uC18C\uC5D0 \uC2E4\uC81C\uB85C \uBA38\uBB38 \uC2DC\uAC04\uAE4C\uC9C0 \uC54C
+    \uC218\uB294 \uC5C6\uB2E4."

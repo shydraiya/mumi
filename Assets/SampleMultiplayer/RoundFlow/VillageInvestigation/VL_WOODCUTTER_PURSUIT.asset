@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25d09b7865ac9cd45b9ecdbad1552b97, type: 3}
+  m_Name: VL_WOODCUTTER_PURSUIT
+  m_EditorClassIdentifier: Assembly-CSharp::Mumi.SampleMultiplayer.DiscoveryItem
+  itemId: VL_WOODCUTTER_PURSUIT
+  displayName: "\uB098\uBB34\uAFBC: \uC0B0\uAE38\uC758 \uC18C\uB3D9"
+  image: {fileID: 0}
+  description: "\u201C\uC5B4\uB450\uC6B4 \uC0B0\uAE38\uC5D0\uC11C \uC9D0\uC2B9\uC774
+    \uC218\uD480\uC744 \uD5E4\uC9D1\uC73C\uBA70 \uB2EC\uB9AC\uB294 \uAC78 \uBD24\uC18C.
+    \uC870\uAE08 \uB4A4\uC5D0\uB294 \uAC13 \uC4F4 \uC0AC\uB0B4 \uD558\uB098\uAC00
+    \uAE38\uC744 \uBC97\uC5B4\uB098 \uD5C8\uB465\uC9C0\uB465 \uC9C0\uB098\uAC14\uC9C0.\n\n\uBA40\uACE0
+    \uC5B4\uB450\uC6CC \uC5BC\uAD74\uC740 \uB611\uB611\uD788 \uBABB \uBD24\uC18C.
+    \uADF8 \uC0AC\uB0B4\uAC00 \uADF8 \uB4A4\uC5D0 \uC5B4\uB514\uC11C \uB204\uAD6C\uB97C
+    \uB9CC\uB0AC\uB294\uC9C0\uB294 \uBAA8\uB974\uC624.\u201D"

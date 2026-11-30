@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25d09b7865ac9cd45b9ecdbad1552b97, type: 3}
+  m_Name: VL_WRAPPED_OBJECT
+  m_EditorClassIdentifier: Assembly-CSharp::Mumi.SampleMultiplayer.DiscoveryItem
+  itemId: VL_WRAPPED_OBJECT
+  displayName: "\uCC9C\uC5D0 \uC2F8\uC778 \uB454\uAE30"
+  image: {fileID: 0}
+  description: "\uBD80\uBD80\uC758 \uC9D1 \uB4A4\uD3B8 \uC7A5\uC791\uB354\uBBF8 \uC55E\uC5D0
+    \uCC9C\uC73C\uB85C \uAC10\uC2FC \uBB3C\uAC74\uC774 \uB193\uC5EC \uC788\uB2E4.\n\n\uCC9C\uC744
+    \uB4E4\uCDB0 \uBCF4\uB2C8 \uB2E8\uB2E8\uD558\uACE0 \uBB49\uD22D\uD55C \uBB3C\uCCB4\uAC00
+    \uB4E4\uC5B4 \uC788\uB2E4. \uBB3C\uCCB4\uC758 \uD45C\uBA74\uACFC \uCC9C \uC548\uCABD\uC5D0
+    \uAC80\uBD89\uC740 \uC5BC\uB8E9\uC774 \uB0A8\uC544 \uC788\uB2E4.\n\n\uB204\uAC00
+    \uC774\uACF3\uC5D0 \uAC00\uC838\uB2E4 \uB193\uC558\uB294\uC9C0, \uB204\uAD6C\uC758
+    \uD53C\uC778\uC9C0\uAE4C\uC9C0\uB294 \uC774 \uBB3C\uAC74\uB9CC\uC73C\uB85C \uC54C
+    \uC218 \uC5C6\uB2E4."

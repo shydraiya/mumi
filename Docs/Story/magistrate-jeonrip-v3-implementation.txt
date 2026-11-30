@@ -1,0 +1,32 @@
+사또 복식 교체 — Meshy Jeonrip V3
+
+사용자의 참고 그림에 맞춰 전립, 붉은/금색 장식과 턱끈, 검은 긴 겉옷, 노랑 상박·빨강 하박 소매, 손목 장식, 파란 허리띠, 금색 매듭, 흰 바지와 검은 신을 구성했다.
+
+직접 메시와 도형을 덧붙인 임시 버전은 사용자가 반려하여 활성 배역에서 제거했고, 임시 생성 스크립트·메시·재질·네트워크 프리팹 등록을 정리했다.
+현재 적용된 복식·모자·장식은 모두 Meshy가 생성한 모델과 텍스처다. 기존 얼굴의 탐욕스러운 관리 이미지는 새 모델 제작 참고에 반영했다.
+
+제작
+- 참고 이미지는 built-in image_gen으로 사용자의 복식 그림과 이전 모델의 체형·얼굴을 바탕으로 정리했다. 무기·문자·워터마크는 포함하지 않는다.
+- 참고 이미지 및 최종 프롬프트: magistrate-jeonrip-v3-reference-prompt.txt.
+- Meshy-t2.5 Smart Topology, 목표 20,000삼각형, Meshy N1 2K 색상 텍스처.
+- 실제 몸체 20,800삼각형, 스킨 본 23개, 색상 텍스처 2048×2048. 혈흔은 별도 스킨 표면으로 연결한다.
+- 모델 15 + 리깅 5 + Idle/Regular Jump 6 = 승인된 총 26크레딧. 잔액 823 → 797.
+- 걷기·달리기는 리깅에 포함. 낙하·착지는 점프 모션에서 파생.
+- 생성·리깅·애니메이션 ID: magistrate-jeonrip-v3-tasks.json.
+
+Unity 연결
+- 원본: Assets/MeshyImports/MagistrateJeonripV3/Magistrate.
+- 새 프리팹: Assets/SampleMultiplayer/PlayerModelsV3/Magistrate/Magistrate_Player.prefab.
+- RoundSettings 역할 0과 RoundNetworkPrefabs에 새 프리팹을 연결했다. 남편과 다른 배역은 유지했다.
+- SampleNetworkPlayer / NoblemanAnimation과 기존 네트워크 이동 구조를 유지했다.
+- 기존 혈흔 텍스처를 새 옷 표면의 정확한 삼각형과 스킨 가중치에 맞춰 연결했다. ST_MAGISTRATE_BLOOD 조사 기능도 유지했다.
+- 선택 화면 초상화는 새 모델로 생성했다. 배역서·단서 문장·서사 설정은 수정하지 않았다.
+- 이전 사또 V2 프리팹은 보존했다.
+
+확인
+- PlayerMotionReview.unity는 현재 RoundSettings의 프리팹 및 해당 프리팹의 MotionReview.controller를 사용한다.
+- Play 후 1~6으로 대기/걷기/달리기/점프/낙하/착지를 선택한다.
+- Mumi/Player Models V2/Import Meshy Jeonrip Magistrate: 새 Meshy 모델만 가져온다. V2 전체 재생성 메뉴는 이전 모델 재생성을 위한 기존 메뉴다.
+- 모션·접지·상태 전환 검증과 네 명 접속/혈흔 조사 검증 결과를 Artifacts/MagistrateJeonripV3에 보관한다.
+- 검증 완료: 모션 12개 배역·클립 조합과 게임용 상태 14개 통과. 새 사또로 네 명 접속·배역 선택·스폰·혈흔 발견·NPC 증언 기록·단계 전환·증거 양도·재접속·최종 공개 흐름 통과.
+- 결과물: Idle.png(실제 모델 렌더), runtime-*.png(Play Mode), motion-review.mp4(새 모델 재생 영상), motion-verification.txt, asset-verification.txt, network-smoke.txt.

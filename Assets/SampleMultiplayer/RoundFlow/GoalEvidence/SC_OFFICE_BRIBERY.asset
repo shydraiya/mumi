@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25d09b7865ac9cd45b9ecdbad1552b97, type: 3}
+  m_Name: SC_OFFICE_BRIBERY
+  m_EditorClassIdentifier: Assembly-CSharp::Mumi.SampleMultiplayer.DiscoveryItem
+  itemId: SC_OFFICE_BRIBERY
+  displayName: "\uAD00\uC9C1 \uB9E4\uC218 \uAE30\uB85D"
+  image: {fileID: 0}
+  description: "\uC0AC\uB610\uAC00 \uC784 \uD310\uC11C\uC5D0\uAC8C \uC7AC\uBB3C\uC744
+    \uAC74\uB124 \uAD00\uC9C1\uC744 \uC5BB\uC740 \uC0AC\uC2E4\uC744 \uB4DC\uB7EC\uB0B4\uB294
+    \uAE30\uB85D\uC774\uB2E4."

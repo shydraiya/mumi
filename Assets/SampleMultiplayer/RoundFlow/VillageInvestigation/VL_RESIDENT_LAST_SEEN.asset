@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25d09b7865ac9cd45b9ecdbad1552b97, type: 3}
+  m_Name: VL_RESIDENT_LAST_SEEN
+  m_EditorClassIdentifier: Assembly-CSharp::Mumi.SampleMultiplayer.DiscoveryItem
+  itemId: VL_RESIDENT_LAST_SEEN
+  displayName: "\uC8FC\uBBFC: \uB9C8\uC9C0\uB9C9 \uB300\uD654 \uBAA9\uACA9"
+  image: {fileID: 0}
+  description: "\u201C\uADF8\uB0A0 \uBC24 \uB9C8\uC744 \uAC00\uC7A5\uC790\uB9AC\uC5D0\uC11C
+    \uC0C1\uC778\uB301 \uC544\uB099\uC774 \uADF8 \uC0AC\uB0B4\uC640 \uC774\uC57C\uAE30\uD558\uB294
+    \uAC78 \uBD24\uC5B4\uC694. \uB098\uC911\uC5D0 \uC8FD\uC5C8\uB2E4\uACE0 \uB4E4\uC740
+    \uADF8\uBD84 \uB9D0\uC774\uC5D0\uC694.\n\n\uADF8\uB54C\uB294 \uC0AC\uB0B4\uAC00
+    \uC11C\uC11C \uB9D0\uC744 \uD558\uACE0 \uC788\uC5C8\uC5B4\uC694. \uBB34\uC2A8
+    \uC774\uC57C\uAE30\uB97C \uD588\uB294\uC9C0\uB294 \uB4E3\uC9C0 \uBABB\uD588\uC5B4\uC694.\u201D\n\n\uC8FC\uBBFC\uC740
+    \uB450 \uC0AC\uB78C\uC774 \uB300\uD654\uD558\uB294 \uAC83\uC744 \uBCF4\uC558\uC73C\uBA70,
+    \uC0B4\uD574 \uC7A5\uBA74\uC744 \uBAA9\uACA9\uD588\uB2E4\uACE0 \uB9D0\uD558\uC9C0\uB294
+    \uC54A\uC558\uB2E4."

@@ -1,0 +1,23 @@
+{
+  "approvedCredits": 52,
+  "characters": [
+    {
+      "key": "Magistrate",
+      "height": 1.75,
+      "previewTask": "01a22b8b-3556-75e2-b291-068d6a71c6ee",
+      "refineTask": "01a22b8c-4362-7178-a9d6-383b1e0ce952",
+      "rigTask": "01a22b8e-8599-761d-b681-cda0a3875f5e",
+      "animationTask": "01a22b91-2256-70b4-8766-2a44cd4e7ff8",
+      "actionIds": [0,466]
+    },
+    {
+      "key": "Husband",
+      "height": 1.8,
+      "previewTask": "01a22b8b-b265-7523-a1ea-07c43363f452",
+      "refineTask": "01a22b8d-5bdd-7268-ba84-c8e57027cd7c",
+      "rigTask": "01a22b8e-a22f-7436-9912-d45b603bf4ef",
+      "animationTask": "01a22b91-2d6b-7679-909e-35f6a37d7a3d",
+      "actionIds": [0,466]
+    }
+  ]
+}

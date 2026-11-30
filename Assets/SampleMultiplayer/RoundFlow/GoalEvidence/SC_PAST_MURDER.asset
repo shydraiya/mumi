@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25d09b7865ac9cd45b9ecdbad1552b97, type: 3}
+  m_Name: SC_PAST_MURDER
+  m_EditorClassIdentifier: Assembly-CSharp::Mumi.SampleMultiplayer.DiscoveryItem
+  itemId: SC_PAST_MURDER
+  displayName: "5\uB144 \uC804 \uC0B4\uC778 \uAD00\uB828 \uAE30\uB85D"
+  image: {fileID: 0}
+  description: "5\uB144 \uC804 \uC0AC\uB610\uAC00 \uD55C \uC5EC\uC778\uC744 \uAC81\uD0C8\uD558\uACE0
+    \uC0B4\uD574\uD55C \uC0AC\uC2E4\uC744 \uB4DC\uB7EC\uB0B4\uB294 \uAE30\uB85D\uC774\uB2E4."

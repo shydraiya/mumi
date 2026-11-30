@@ -1,0 +1,35 @@
+사또·남편 신규 플레이어 모델 — 2026-11-30
+
+이 문서는 초기 V2 제작 기록이다. 현재 사또는 사용자 참고 복식에 맞춰 Meshy에서 재제작한 V3가 적용되어 있다. 최신 상태는 magistrate-jeonrip-v3-implementation.txt와 magistrate-jeonrip-v3-tasks.json을 따른다. 남편은 V2를 유지한다.
+
+제작과 비용
+- 승인된 Meshy-t2.5 Smart Topology, 목표 약 20,000 삼각형, 2K 텍스처.
+- 두 인물 각각 형상 5 + 텍스처 10 + 리깅 5 + Idle/Regular Jump 6 = 26크레딧.
+- 합계 52크레딧. 작업 전 875, 작업 후 823. 추가 유료 재생성 없음.
+- 작업 ID는 player-models-v2-tasks.json에 기록. 원본은 Assets/MeshyImports/PlayerModelsV2.
+
+구성
+- 사또: 배가 나온 체형, 수염, 자주빛 관복과 검은 관모. Meshy의 원뿔형 모자는 원본을 보존하고 새 몸체 메시에서 모자 부분만 제거하여 짧은 날개 달린 관모로 로컬 보정했다.
+- 남편: 단정한 얼굴, 상투, 흰 저고리와 바지. 기획상 신분·행적·나이를 새로 확정하지 않는다. 생성 프롬프트의 연령 표현은 시각적 제작 기준이다.
+- Meshy 리깅의 스킨 본은 각 23개. 손가락·표정용 별도 리깅과 물리 천 시뮬레이션은 포함하지 않는다.
+- 사또 몸체 18,907삼각형(관모 보정 후), 남편 20,793삼각형. 사또 관모와 기존 혈흔 표면은 별도 메시다.
+- URP Lit 재질에 2K 색상/노멀 맵 연결. 거칠기·금속성 원본 맵도 다운로드해 보존했다.
+
+모션과 기존 시스템 연결
+- 대기/걷기/달리기: Meshy 모션을 복제하여 반복 클립으로 구성.
+- 점프: Meshy Regular Jump의 공중 구간 사용. 낙하/착지는 동일 모션의 후반부에서 파생.
+- Meshy Armature/Hips의 로컬 Z축이 수직이다. 수평 루트 이동을 제거하고 공중 클립의 전신 상승 이동을 제거해 CharacterController 점프와 중복되지 않게 했다.
+- 대기/걷기/달리기/착지는 지면 접촉을 보정했다. 공중 클립은 반복하지 않고 마지막 자세를 유지한다.
+- 기존 SampleNetworkPlayer와 NoblemanAnimation을 그대로 사용한다. Speed/Grounded/VerticalSpeed 및 기존 소유자 이동·회전·네트워크 동기화 구조를 유지한다.
+- 새 프리팹: Assets/SampleMultiplayer/PlayerModelsV2/{Magistrate,Husband}/각배역_Player.prefab.
+- RoundSettings 역할 0/1과 RoundNetworkPrefabs에 새 프리팹을 연결했다. 선택 화면 초상화도 각 폴더의 Portrait.png로 연결했다.
+- 사또 혈흔과 ST_MAGISTRATE_BLOOD 조사 영역을 새 관복에 연결했다. 새 혈흔 메시·재질은 사또 폴더의 ClothingBlood에 보관해 기존 모델의 혈흔 자산을 덮어쓰지 않는다.
+- 기존 두 프리팹, 다른 배역, 배역서·단서 설명·서사·마을 배치를 유지했다.
+
+검토 방법과 기록
+- Assets/SampleMultiplayer/PlayerModelsV2/PlayerMotionReview.unity에서 Play.
+- 두 모델이 3초마다 모션을 전환한다. 숫자 1~6으로 대기/걷기/달리기/점프/낙하/착지를 선택할 수 있다.
+- Mumi/Player Models V2 메뉴: 새 자산 구성, 검토 씬, 초상화/포즈 렌더링, Play Mode 모션 검증.
+- Artifacts/PlayerModelsV2/motion-verification.txt: 실제 Play Mode에서 12개 배역·모션 조합과 14개 게임용 상태 확인. 뼈 변형, 착지 복귀, 바닥 접촉, 비정상 스킨 확장, 루트 누적 이동 검사.
+- Artifacts/PlayerModelsV2/motion-review.mp4: 실제 재생 프레임으로 만든 약 18초 검토 영상.
+- Artifacts/RoundFlow/network-smoke.txt: 네 명 접속, 배역·플레이어 생성, 혈흔 발견, NPC 증언·기록, 장면 전환·재접속 등 기존 회귀 검증 결과.

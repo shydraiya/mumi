@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25d09b7865ac9cd45b9ecdbad1552b97, type: 3}
+  m_Name: SO_WIFE_LETTERS_TRUTH
+  m_EditorClassIdentifier: Assembly-CSharp::Mumi.SampleMultiplayer.DiscoveryItem
+  itemId: SO_WIFE_LETTERS_TRUTH
+  displayName: "\uC544\uB0B4: \uC228\uACA8\uC9C4 \uC11C\uC2E0 \xB7 \uC99D\uAC70 \uC81C\uC2DC
+    \uD6C4"
+  image: {fileID: 0}
+  description: "\u2026\uC81C\uAC00 \uAC00\uC838\uC640 \uC228\uAE34 \uC11C\uC2E0\uB4E4\uC774
+    \uB9DE\uC544\uC694. \uADF8\uB0A0 \uADF8\uBD84\uACFC \uB9CC\uB0AC\uACE0, \uC2DC\uC2E0\uC758
+    \uD488\uC18D\uC5D0\uC11C \uC11C\uC2E0\uC744 \uAEBC\uB0C8\uC5B4\uC694. \uC774\uC81C
+    \uBAA8\uB978\uB2E4\uACE0 \uBC1C\uBE8C\uD560 \uC218\uB294 \uC5C6\uACA0\uB124\uC694."

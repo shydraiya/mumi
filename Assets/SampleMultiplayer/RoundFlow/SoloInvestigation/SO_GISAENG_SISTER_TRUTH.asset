@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25d09b7865ac9cd45b9ecdbad1552b97, type: 3}
+  m_Name: SO_GISAENG_SISTER_TRUTH
+  m_EditorClassIdentifier: Assembly-CSharp::Mumi.SampleMultiplayer.DiscoveryItem
+  itemId: SO_GISAENG_SISTER_TRUTH
+  displayName: "\uAE30\uC0DD: \uC0AC\uB610\uC640\uC758 \uC0AC\uC5F0 \xB7 \uC99D\uAC70
+    \uC81C\uC2DC \uD6C4"
+  image: {fileID: 0}
+  description: "\uC774 \uAE30\uB85D \uC18D \uC5EC\uC778\uC740 \uC81C \uC5B8\uB2C8\uC608\uC694.
+    \uC0AC\uB610\uAC00 \uC5B8\uB2C8\uB97C \uAC81\uD0C8\uD558\uACE0 \uC8FD\uC600\uC5B4\uC694.
+    \uC800\uB294 \uC5B8\uB2C8\uC758 \uBCF5\uC218\uB97C \uC704\uD574 \uC0AC\uB610\uC5D0\uAC8C
+    \uC811\uADFC\uD588\uACE0, \uC5B4\uC0AC \uB098\uB9AC\uC5D0\uAC8C \uADF8 \uC8C4\uB97C
+    \uACE0\uBC1C\uD588\uC5B4\uC694. \uADF8\uB798\uC11C \uADF8\uB0A0 \uBC24 \uB2E4\uC2DC
+    \uB9CC\uB098\uAE30\uB85C \uD588\uB358 \uAC70\uC608\uC694."

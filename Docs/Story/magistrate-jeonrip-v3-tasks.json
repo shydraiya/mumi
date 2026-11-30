@@ -1,0 +1,19 @@
+{
+  "approvedCredits": 26,
+  "usedCredits": 26,
+  "balanceBefore": 823,
+  "balanceAfter": 797,
+  "ai_model": "meshy-t2.5",
+  "texture_model": "meshy-n1",
+  "target_polycount": 20000,
+  "textureResolution": "2k",
+  "referenceImage": "Assets/MeshyImports/MagistrateJeonripV3/Reference.png",
+  "generationTask": "01a22be5-882c-7231-94fd-5bfd34077b02",
+  "rigTask": "01a22be6-7419-7073-a505-5ea0fba96e80",
+  "animationTask": "01a22be8-0633-75bb-9aea-32e9e955b054",
+  "actionIds": [
+    0,
+    466
+  ],
+  "prefab": "Assets/SampleMultiplayer/PlayerModelsV3/Magistrate/Magistrate_Player.prefab"
+}
